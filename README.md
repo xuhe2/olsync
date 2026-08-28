@@ -1,3 +1,5 @@
+
+
 # olsync
 
 [English Documentation](./README.md) | [中文文档](./README_zh.md)
@@ -26,7 +28,7 @@ backup.path – The folder where backups will be stored
 
 backup.keep_last – How many recent backups to keep per project
 
-backup.schedule – Cron expression for automatic backups
+backup.schedule – Cron expression (with seconds) for automatic backups
 
 3. **Build and Run**
 
